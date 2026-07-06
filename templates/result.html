@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block title %}
+Result
+{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-lg-8">
+
+            <div class="card shadow">
+
+                <div class="card-body p-5">
+
+                    <h2 class="text-center mb-4">
+                        Hasil Prediksi
+                    </h2>
+
+                    <div class="text-center">
+
+                        <img
+                            src="{{ image_file }}"
+                            class="img-fluid rounded mb-4"
+                            style="max-height:400px;">
+
+                    </div>
+
+                    <table class="table table-bordered">
+
+                        <tr>
+
+                            <th>Jenis Kopi</th>
+
+                            <td>{{ prediction }}</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <th>Confidence</th>
+
+                            <td>{{ confidence }} %</td>
+
+                        </tr>
+
+                    </table>
+
+                    <div class="d-grid">
+
+                        <a href="/"
+                           class="btn btn-primary">
+
+                            Prediksi Lagi
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

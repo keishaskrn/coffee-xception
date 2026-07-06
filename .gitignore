@@ -1,0 +1,17 @@
+# Model
+model/
+*.keras
+
+# Dataset
+dataset/
+dataset_new/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# Upload
+static/uploads/

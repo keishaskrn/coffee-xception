@@ -1,0 +1,28 @@
+body{
+    background:#f8f5f2;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.navbar{
+    background:#4e342e !important;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+}
+
+.btn-primary{
+    background:#6F4E37;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#5D4037;
+}
+
+.footer{
+    background:#4e342e;
+    color:white;
+    padding:20px;
+}

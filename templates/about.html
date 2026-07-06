@@ -1,0 +1,144 @@
+{% extends "base.html" %}
+
+{% block title %}
+Tentang Aplikasi
+{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+<div class="row">
+
+<div class="col-lg-10 mx-auto">
+
+<div class="card shadow border-0">
+
+<div class="card-body p-5">
+
+<h2 class="text-center mb-4">
+
+<i class="bi bi-info-circle-fill text-primary"></i>
+
+Tentang Aplikasi
+
+</h2>
+
+<p class="lead text-center">
+
+Aplikasi ini dibuat untuk mengklasifikasikan jenis kopi menggunakan
+Transfer Learning dengan model Xception.
+
+</p>
+
+<hr>
+
+<div class="row mt-4">
+
+<div class="col-md-6">
+
+<h4>
+
+<i class="bi bi-cpu-fill"></i>
+
+Teknologi
+
+</h4>
+
+<ul>
+
+<li>Python</li>
+
+<li>Flask</li>
+
+<li>TensorFlow</li>
+
+<li>Keras</li>
+
+<li>Xception</li>
+
+<li>Bootstrap 5</li>
+
+</ul>
+
+</div>
+
+<div class="col-md-6">
+
+<h4>
+
+<i class="bi bi-list-check"></i>
+
+Fitur
+
+</h4>
+
+<ul>
+
+<li>Upload gambar kopi</li>
+
+<li>Klasifikasi otomatis</li>
+
+<li>Confidence Score</li>
+
+<li>Transfer Learning Xception</li>
+
+<li>Fine Tuning</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<hr>
+
+<h4 class="mt-4">
+
+Alur Sistem
+
+</h4>
+
+<ol>
+
+<li>User mengunggah gambar kopi.</li>
+
+<li>Flask menerima gambar.</li>
+
+<li>Gambar diproses menggunakan preprocess_input Xception.</li>
+
+<li>Model melakukan klasifikasi.</li>
+
+<li>Hasil prediksi ditampilkan kepada pengguna.</li>
+
+</ol>
+
+<hr>
+
+<div class="text-center mt-4">
+
+<h5>
+
+Computer Vision Project
+
+</h5>
+
+<p>
+
+Transfer Learning Xception untuk Klasifikasi Jenis Kopi Berbasis Web Menggunakan Flask
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}
